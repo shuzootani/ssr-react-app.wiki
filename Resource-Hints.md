@@ -1,3 +1,6 @@
+https://www.keycdn.com/blog/resource-hints
+https://w3c.github.io/resource-hints/
+
 ## Prefetch
 
 ```html
